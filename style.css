@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap');
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    font-size:1rem;
+    font-family: 'Karla',sans-serif;
+    background-color: hsl(204, 43%, 93%);
+}
+.price-component{
+    margin-top: 2rem;
+    max-width: 23.4375rem;
+    width:100%;
+    overflow: hidden;
+    border-radius: 0.6rem;
+    box-shadow:0 0.625rem 1.25rem rgba(0,0,0,0.1);
+}
+section{
+    display:flex;
+    flex-wrap: wrap;
+    flex-direction:column;
+    align-items: flex-start;
+    gap:1rem;
+    padding: 2rem;
+    width:100%;
+}
+.description_details{
+    background-color: hsl(0, 0%, 100%);
+}
+h1{
+    font-size: 1.5rem;
+    font-weight: 700;
+    color:hsl(179, 62%, 43%);
+}
+h1+h2{
+    color: hsl(71, 73%, 54%);
+    font-weight: 700;
+}
+h2+p{
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 150%;
+    color:hsl(218, 22%, 67%);
+}
+h2{
+    font-size: 1.17rem;
+    font-weight: 700;
+    color: hsl(0, 0%, 100%);
+}
+.subscription{
+    background-color:hsl(179, 62%, 43%);
+    color: hsl(0, 0%, 100%);
+}
+.price{
+    display: flex;
+    align-items: center;
+    gap:0.8125rem;
+}
+.price+p{
+    font-size: 0.8125rem;
+    margin-bottom: 0.8rem;
+}
+strong{
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+span{
+    color:rgba(255, 255, 255,0.562);
+    font-size: 0.8125rem;
+}
+.subscription+p{
+    color: hsl(204, 43%, 93%);
+}
+.btn{
+    padding: 1rem 2rem;
+    font-size: 1rem;
+    font-weight: 700;
+    box-shadow: 0 0.625rem 1.25rem rgba(0,0,0,0.1);
+    border-radius: 0.375rem;
+    color:hsl(0, 0%, 100%);
+    background-color:  hsl(71, 73%, 54%);
+    text-decoration: none;
+    text-align: center;
+    width:100%;
+
+}
+.why_us{
+    background-color: hsla(179, 62%, 43%, 0.795);
+}
+pre{
+    color:rgba(255, 255, 255,0.719);
+    white-space: pre-line;
+    line-height: 150%;
+    font-size: 0.8125rem;
+    font-family: inherit;
+}
+
+@media(min-width:48rem){
+    .price-component{
+        max-width: 36.875rem;
+    }
+    .joint{
+        display: flex;
+        width: 100%;
+    }
+    .subscription,.why_us{
+        width:100%;
+    }
+}
